@@ -3,14 +3,16 @@ import { Chain } from '../../../../types/chain.types';
 const meta: Chain = {
   id: 'starknet',
   graph_id: null,
-  name: 'Starknet',
-  alt_names: [],
-  standard: 'erc20',
+  name: 'Starknet', // missing
+  alt_names: [], // missing
+  standard: 'erc20', // missing
   block_type: {
+    // missing
     label: 'sf.ethereum.type.v2.Block',
     url: 'https://buf.build/streamingfast/firehose-ethereum/docs/main:sf.ethereum.type.v2',
   },
   icon: {
+    // missing
     id: 'networks/starknet',
     brand_theme: 'both',
   },
