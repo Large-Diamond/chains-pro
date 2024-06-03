@@ -16,9 +16,9 @@ const meta: Chain = {
     variants: ['branded', 'mono'],
   },
   supported_services: {
-    rpc: 'unreleased',
-    firehose: 'deprecated',
-    substreams: 'unreleased',
+    rpc: 'released',
+    firehose: 'released',
+    substreams: 'released',
   },
   metadata: {
     website: 'https://ethereum.org/',
