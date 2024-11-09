@@ -18,12 +18,12 @@ const meta: ___InternalChain = {
   },
   supported_services: {
     firehose: {
-      beta_released_at: null,
+      beta_released_at: '2024-11-08T00:00:00.000Z',
       full_released_at: null,
       deprecated_at: null,
     },
     substreams: {
-      beta_released_at: null,
+      beta_released_at: '2024-11-08T00:00:00.000Z',
       full_released_at: null,
       deprecated_at: null,
     },
