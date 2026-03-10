@@ -41,10 +41,10 @@
   "devDependencies": {
     "@token-icons/core": "^2.14.0",
     "@types/bun": "latest",
-    "@types/jest": "^29.5.12",
+    "@types/jest": "^30.0.0",
     "@web3icons/core": "^3.12.1",
     "husky": "^9.0.11",
-    "jest": "^29.7.0",
+    "jest": "^30.3.0",
     "prettier": "^3.2.5",
     "ts-morph": "^22.0.0",
     "tsup": "^8.2.4"
